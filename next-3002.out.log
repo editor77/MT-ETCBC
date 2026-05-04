@@ -1,0 +1,27 @@
+▲ Next.js 16.2.4 (Turbopack)
+- Local:         http://localhost:3002
+- Network:       http://192.168.56.1:3002
+- Environments: .env
+✓ Ready in 13.4s
+
+ GET / 200 in 1956ms (next.js: 1214ms, application-code: 742ms)
+ GET / 200 in 291ms (next.js: 12ms, application-code: 279ms)
+ GET /api/lexicon?search=&page=1&limit=50&sort=occurrences&order=desc 200 in 1179ms (next.js: 1024ms, application-code: 155ms)
+ GET /api/books 200 in 1199ms (next.js: 730ms, application-code: 469ms)
+ GET /api/stats 200 in 1208ms (next.js: 877ms, application-code: 330ms)
+ GET /api/book?name=Numeri 200 in 721ms (next.js: 182ms, application-code: 539ms)
+ GET /api/trees/chapter?book=Genesis&chapter=1 200 in 718ms (next.js: 148ms, application-code: 570ms)
+ GET /api/trees/chapter?book=Genesis&chapter=1 200 in 679ms (next.js: 16ms, application-code: 663ms)
+ GET /api/tree?book=Genesis&chapter=1&verse=1 200 in 738ms (next.js: 177ms, application-code: 562ms)
+ GET /api/trees/chapter?book=Genesis&chapter=1 200 in 614ms (next.js: 7ms, application-code: 607ms)
+ GET /api/trees/chapter?book=Genesis&chapter=1 200 in 622ms (next.js: 15ms, application-code: 607ms)
+ GET /api/trees/chapter?book=Genesis&chapter=1 200 in 586ms (next.js: 10ms, application-code: 576ms)
+ GET /api/tree?book=Genesis&chapter=1&verse=1 200 in 703ms (next.js: 12ms, application-code: 691ms)
+ GET /api/trees/chapter?book=Genesis&chapter=1 200 in 563ms (next.js: 17ms, application-code: 546ms)
+ POST /api/query/chat 500 in 1250ms (next.js: 1222ms, application-code: 28ms)
+ POST /api/search 200 in 972ms (next.js: 162ms, application-code: 810ms)
+ POST /api/search 200 in 1718ms (next.js: 9ms, application-code: 1709ms)
+ POST /api/search 200 in 1688ms (next.js: 8ms, application-code: 1680ms)
+ POST /api/search 200 in 1395ms (next.js: 5ms, application-code: 1389ms)
+ POST /api/search 200 in 1527ms (next.js: 7ms, application-code: 1520ms)
+ POST /api/search 200 in 1758ms (next.js: 9ms, application-code: 1749ms)

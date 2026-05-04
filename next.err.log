@@ -1,0 +1,69 @@
+[browser] Uncaught Error: Hydration failed because the server rendered HTML didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <ClientPageRoot Component={function Home} serverProvidedParams={{...}}>
+      <Home params={Promise} searchParams={Promise}>
+        <div className="min-h-scre...">
+          <header>
+          <main className="flex-1">
+            <section>
+            <section>
+            <section>
+            <section>
+            <section>
+            <section id="api-reference" className="py-16 bord...">
+              <div className="max-w-7xl ...">
+                <div>
+                <p>
+                <div>
+                <div className="grid md:gr...">
+                  <Card className="bg-slate-9...">
+                    <div data-slot="card" className="text-card-...">
+                      <CardHeader>
+                      <CardContent className="pt-0">
+                        <div data-slot="card-content" className="px-6 pt-0">
+                          <CodeBlock code={"import f..."}>
+                            <div className="relative r...">
+                              <div>
+                              <pre className="p-4 overfl...">
+                                <code className="text-sm fo...">
+                                  <div className="flex">
+                                    <span>
+                                    <span
+                                      dangerouslySetInnerHTML={{
++                                       __html: "<span class=<span class=\"text-emerald-400\">\"text-purple-400\"</spa..."
+-                                       __html: "<span class=\"&lt;span\">\"text-purple-400\"</span>&gt;import"
+                                      }}
+                                    >
+-                                   {" fabric"}
+                                  ...
+                              ...
+                  ...
+                ...
+          ...
+
+    at <unknown> (https://react.dev/link/hydration-mismatch)
+    at div (<anonymous>)
+    at <unknown> (src/app/page.tsx:466:11)
+    at Array.map (<anonymous>)
+    at CodeBlock (src/app/page.tsx:465:34)
+    at <unknown> (src/app/page.tsx:1925:49)
+    at Array.map (<anonymous>)
+    at Home (src/app/page.tsx:1916:25)
+  464 |       <pre className="p-4 overflow-x-auto custom-scrollbar"><code className="text-sm font...
+  465 |         {highlighted.split('\n').map((line, i) => (
+> 466 |           <div key={i} className="flex"><span className="select-none text-slate-600 w-8 t...
+      |           ^
+  467 |         ))}
+  468 |       </code></pre>
+  469 |       <CopyBtn text={code} />

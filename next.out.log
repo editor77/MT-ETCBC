@@ -1,0 +1,16 @@
+▲ Next.js 16.2.4 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.56.1:3000
+- Environments: .env
+✓ Ready in 1363ms
+
+ GET / 200 in 1626ms (next.js: 557ms, application-code: 1069ms)
+ GET /api/lexicon?search=&page=1&limit=50&sort=occurrences&order=desc 200 in 653ms (next.js: 497ms, application-code: 156ms)
+ GET /api/books 200 in 681ms (next.js: 228ms, application-code: 452ms)
+ GET /api/stats 200 in 688ms (next.js: 362ms, application-code: 326ms)
+ GET / 200 in 291ms (next.js: 13ms, application-code: 278ms)
+ GET /api/books 200 in 28ms (next.js: 7ms, application-code: 21ms)
+ GET /api/book?name=Genesis 200 in 622ms (next.js: 123ms, application-code: 499ms)
+ GET /api/verse?book=Genesis&chapter=1&verse=1 200 in 373ms (next.js: 113ms, application-code: 259ms)
+ GET /api/lexicon?limit=3 200 in 51ms (next.js: 6ms, application-code: 44ms)
+ POST /api/search 200 in 435ms (next.js: 106ms, application-code: 329ms)
